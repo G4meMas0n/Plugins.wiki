@@ -6,7 +6,7 @@ Currently there are only two available translations that get shiped with Plugin.
 * _**English** (identifier: **`en`**)_ 
 * _**German** (identifier: **`de`**)_
 
-To change between these translations use the `locale` option in the [Plugins Configuration](https://github.com/G4meMas0n/Plugins/wiki/Configuration), in which you must specify the identifier of the desired language, such as _`en`_ or _`de`_.
+To change between these translations use the `locale` option in the [Plugins Configuration](https://github.com/G4meMas0n/Plugins/wiki/Configuration#plugin-configuration-file-top), in which you must specify the identifier of the desired language, such as _`en`_ or _`de`_.
 
 ### Defining Locales
 Even when there are currently only two available translations, you can also define new locales. For defining new translations you can download one of the latest available `messages_<identifier>.properties` translations from [here](https://github.com/G4meMas0n/Plugins/tree/release/Plugins/src/main/resources/resources) and place it into a `resources` folder in your Plugins directory. Now you can rename the identifier of the downloaded file to the identifier of the locale you want to define.
