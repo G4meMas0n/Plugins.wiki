@@ -1,4 +1,4 @@
-Plugins uses, like many other Plugins, a storage files in the YAML Format (YAML Ain't Markup Language, Version 1.1) to store the plugin configuration.
+Plugins uses, like many other Plugins, a storage files in the YAML Format ([YAML Ain't Markup Language](https://yaml.org/), Version 1.1) to store the plugin configuration.
 
 It's important that you do not break the formatting while you are editing these storage files.
 
