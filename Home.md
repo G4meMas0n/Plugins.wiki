@@ -7,7 +7,7 @@ Plugins is a Bukkit/Spigot Plugin that provides options to manage Plugins while 
 * Viewing Informations of Plugins
 
 ## Pages
-* [Home](https://github.com/G4meMas0n/Chats/wiki)
+* [Home](https://github.com/G4meMas0n/Plugins/wiki)
 * [Commands](https://github.com/G4meMas0n/Plugins/wiki/Commands)
 * [Configuration](https://github.com/G4meMas0n/Plugins/wiki/Configuration)
 * [Permissions](https://github.com/G4meMas0n/Plugins/wiki/Permissions)
