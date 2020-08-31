@@ -7,8 +7,8 @@ _**Note:** Arguments enclosed in `[ ]` are optional, those enclosed in `< >` are
 ```
 
 * **Description:** The main command to manage all plugins.
-* **Permissions:** `plugins.use`
-* **Usage:** `/plugin (disable|enable|info|load|reload|version) [<arguments>]`
+* **Permissions:** `plugins.manage`
+* **Usage:** `/plugin (disable|enable|info|load|lookup|reload|version) [<arguments>]`
 
 ***
 
@@ -17,7 +17,7 @@ _**Note:** Arguments enclosed in `[ ]` are optional, those enclosed in `< >` are
 ```
 
 * **Description:** Disables a running plugin.
-* **Permissions:** `plugins.use`, `plugins.disable`
+* **Permissions:** `plugins.manage`, `plugins.disable`
 * **Usage:** `/plugin disable <plugin>`
 
 ***
@@ -27,7 +27,7 @@ _**Note:** Arguments enclosed in `[ ]` are optional, those enclosed in `< >` are
 ```
 
 * **Description:** Enables a loaded plugin.
-* **Permissions:** `plugins.use`, `plugins.enable`
+* **Permissions:** `plugins.manage`, `plugins.enable`
 * **Usage:** `/plugin enable <plugin>`
 
 ***
@@ -37,7 +37,7 @@ _**Note:** Arguments enclosed in `[ ]` are optional, those enclosed in `< >` are
 ```
 
 * **Description:** Shows information's of a loaded plugin.
-* **Permissions:** `plugins.use`, `plugins.info`
+* **Permissions:** `plugins.manage`, `plugins.info`
 * **Usage:** `/plugin info <plugin>`
 
 ***
@@ -47,8 +47,18 @@ _**Note:** Arguments enclosed in `[ ]` are optional, those enclosed in `< >` are
 ```
 
 * **Description:** Loads a new plugin from an archive in the plugins folder.
-* **Permissions:** `plugins.use`, `plugins.load`
+* **Permissions:** `plugins.manage`, `plugins.load`
 * **Usage:** `/plugin load <archive>`
+
+***
+
+```
+/plugin lookup
+```
+
+* **Description:** Lookups for plugins that has registered a specified alias or command.
+* **Permissions:** `plugins.manage`, `plugins.lookup`
+* **Usage:** `/plugin lookup <alias|command>`
 
 ***
 
@@ -57,7 +67,7 @@ _**Note:** Arguments enclosed in `[ ]` are optional, those enclosed in `< >` are
 ```
 
 * **Description:** Reloads this plugin.
-* **Permissions:** `plugins.use`, `plugins.reload`
+* **Permissions:** `plugins.manage`, `plugins.reload`
 * **Usage:** `/plugin reload`
 
 ***
@@ -67,5 +77,5 @@ _**Note:** Arguments enclosed in `[ ]` are optional, those enclosed in `< >` are
 ```
 
 * **Description:** Shows the version of this or an another plugin.
-* **Permissions:** `plugins.use`, `plugins.version`
+* **Permissions:** `plugins.manage`, `plugins.version`
 * **Usage:** `/plugin version [<plugin>]`
